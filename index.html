@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOBOLLE | Tienda Oficial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <div class="logo">BOBOLLE</div>
+            <div class="header-icons">
+                <div class="cart-trigger" id="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-slider">
+        <div class="hero" style="background-image: url('img/img3.jpeg');">
+            <div class="hero-text">
+                <h1>BOBOLLE</h1>
+                <p>Colección Faldas 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">Catálogo</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img1.jpeg" alt="Falda Roja">
+                    <div class="size-selector">
+                        <select id="size-1">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="1" data-name="Falda Rojo Intenso" data-price="255" data-size-id="size-1">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Rojo Intenso</h3><span>$255</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img5.jpeg" alt="Conjunto Rojo">
+                    <div class="size-selector">
+                        <select id="size-5">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="5" data-name="Conjunto Rojo y Negro" data-price="499" data-size-id="size-5">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Conjunto Rojo y Negro</h3><span>$499</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img7.jpeg" alt="Falda Negra">
+                    <div class="size-selector">
+                        <select id="size-7">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="7" data-name="Falda Vaquera Negra" data-price="279" data-size-id="size-7">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Vaquera Negra</h3><span>$279</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img9.jpeg" alt="Conjunto Cebra">
+                    <div class="size-selector">
+                        <select id="size-9">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="9" data-name="Conjunto Cebra" data-price="469" data-size-id="size-9">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Conjunto Cebra</h3><span>$469</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img11.jpeg" alt="Falda Rosa">
+                    <div class="size-selector">
+                        <select id="size-11">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="11" data-name="Falda Gamuza Rosa Palo" data-price="279" data-size-id="size-11">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Gamuza Rosa Palo</h3><span>$279</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img13.jpeg" alt="Falda Flor">
+                    <div class="size-selector">
+                        <select id="size-13">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="13" data-name="Falda Negra Corte Flor" data-price="239" data-size-id="size-13">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Negra Corte Flor</h3><span>$239</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img15.jpeg" alt="Falda Leopardo">
+                    <div class="size-selector">
+                        <select id="size-15">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="15" data-name="Falda Leopardo" data-price="239" data-size-id="size-15">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Leopardo</h3><span>$239</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img17.jpeg" alt="Falda Café">
+                    <div class="size-selector">
+                        <select id="size-17">
+                            <option value="EX">EX</option><option value="S">S</option>
+                            <option value="M">M</option><option value="L">L</option><option value="XG">XG</option>
+                        </select>
+                    </div>
+                    <button class="add-btn" data-id="17" data-name="Falda Gamuza Café" data-price="279" data-size-id="size-17">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Falda Gamuza Café</h3><span>$279</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img19.jpeg" alt="Pantalón">
+                    <div class="size-selector"><select id="size-19"><option value="EX">EX</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XG">XG</option></select></div>
+                    <button class="add-btn" data-id="19" data-name="Pantalón Casual" data-price="189" data-size-id="size-19">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Pantalón Casual</h3><span>$189</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img26.jpeg" alt="Short">
+                    <div class="size-selector"><select id="size-26"><option value="EX">EX</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XG">XG</option></select></div>
+                    <button class="add-btn" data-id="26" data-name="Short Casual" data-price="119" data-size-id="size-26">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Short Casual</h3><span>$119</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img29.jpeg" alt="Conjunto">
+                    <div class="size-selector"><select id="size-29"><option value="EX">EX</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XG">XG</option></select></div>
+                    <button class="add-btn" data-id="29" data-name="Conjunto Casual" data-price="229" data-size-id="size-29">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Conjunto Casual</h3><span>$229</span></div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="img/img32.jpeg" alt="Modelo">
+                    <div class="size-selector"><select id="size-32"><option value="EX">EX</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XG">XG</option></select></div>
+                    <button class="add-btn" data-id="32" data-name="Modelo de Ropa" data-price="350" data-size-id="size-32">Añadir</button>
+                </div>
+                <div class="product-info"><h3>Modelo Temporada</h3><span>$350</span></div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="overlay"></div>
+    <div class="cart-drawer" id="drawer">
+        <div class="cart-header">
+            <h3>Tu Compra</h3>
+            <i class="fa-solid fa-xmark" id="close-cart"></i>
+        </div>
+        <div id="cart-content" class="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="total-row"><strong>Total:</strong><span id="cart-total">$0</span></div>
+            <button class="checkout-btn">Finalizar por WhatsApp</button>
+        </div>
+    </div>
+
+    <div class="social-bar">
+        <a href="https://www.instagram.com/bobolle_mx?igsh=cHkyN2Myd2ZuOGVp&utm_source=qr" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/18Vg8yxbjk/?mibextid=wwXIfr" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+    </div>
+
+    <a href="https://wa.me/525951070435" class="whatsapp-btn" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        let cart = [];
+        const drawer = document.getElementById('drawer');
+        const overlay = document.getElementById('overlay');
+        const cartContent = document.getElementById('cart-content');
+        const cartCount = document.getElementById('cart-count');
+        const cartTotal = document.getElementById('cart-total');
+
+        document.getElementById('cart-btn').onclick = () => { drawer.classList.add('open'); overlay.classList.add('open'); }
+        document.getElementById('close-cart').onclick = () => { drawer.classList.remove('open'); overlay.classList.remove('open'); }
+        overlay.onclick = () => { drawer.classList.remove('open'); overlay.classList.remove('open'); }
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.onclick = (e) => {
+                const sizeId = e.target.dataset.sizeId;
+                const size = document.getElementById(sizeId).value;
+                const item = {
+                    name: e.target.dataset.name,
+                    price: parseInt(e.target.dataset.price),
+                    size: size
+                };
+                cart.push(item);
+                updateUI();
+                drawer.classList.add('open');
+                overlay.classList.add('open');
+            }
+        });
+
+        function updateUI() {
+            cartCount.innerText = cart.length;
+            cartContent.innerHTML = cart.map((item, index) => `
+                <div class="item-in-cart">
+                    <div>
+                        <p><strong>${item.name}</strong></p>
+                        <p>Talla: ${item.size} | $${item.price}</p>
+                    </div>
+                    <i class="fa-solid fa-trash" onclick="remove(${index})"></i>
+                </div>
+            `).join('');
+            const total = cart.reduce((acc, item) => acc + item.price, 0);
+            cartTotal.innerText = `$${total}`;
+        }
+
+        window.remove = (index) => {
+            cart.splice(index, 1);
+            updateUI();
+        }
+    </script>
+</body>
+</html>
